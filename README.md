@@ -46,35 +46,37 @@
 
 <p align="center">
   <a href="https://github.com/ivan0525/Pomelo">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ivan0525&repo=Pomelo&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="Pomelo" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ivan0525&repo=Pomelo&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="Pomelo" />
   </a>
   <a href="https://github.com/ivan0525/EchoBox">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ivan0525&repo=EchoBox&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="EchoBox" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ivan0525&repo=EchoBox&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="EchoBox" />
   </a>
   <a href="https://github.com/ivan0525/fe-notes">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ivan0525&repo=fe-notes&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="fe-notes" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ivan0525&repo=fe-notes&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="fe-notes" />
   </a>
   <a href="https://github.com/ivan0525/candy_tank">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ivan0525&repo=candy_tank&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="candy_tank" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ivan0525&repo=candy_tank&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="candy_tank" />
   </a>
 </p>
+
 
 ---
 
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ivan0525&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivan0525&layout=compact&langs_count=8&theme=transparent&title_color=6366F1&text_color=6B7280&border_color=E5E7EB" alt="Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=ivan0525&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ivan0525&layout=compact&langs_count=8&theme=transparent&title_color=6366F1&text_color=6B7280&border_color=E5E7EB" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ivan0525&theme=transparent&ring=6366F1&fire=F59E0B&currStreakLabel=6366F1&sideLabels=6B7280&dates=9CA3AF&stroke=E5E7EB&border=E5E7EB" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=ivan0525&theme=transparent&ring=6366F1&fire=F59E0B&currStreakLabel=6366F1&sideLabels=6B7280&dates=9CA3AF&stroke=E5E7EB&border=E5E7EB" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ivan0525&bg_color=00000000&color=6366F1&line=8B5CF6&point=0EA5E9&area=true&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ivan0525&bg_color=00000000&color=6366F1&line=8B5CF6&point=0EA5E9&area=true&hide_border=true" alt="Activity Graph" />
 </p>
+
 
 <!-- Footer Banner -->
 <p align="center">
