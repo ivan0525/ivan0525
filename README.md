@@ -48,8 +48,8 @@
   <a href="https://github.com/ivan0525/Pomelo">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=ivan0525&repo=Pomelo&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="Pomelo" />
   </a>
-  <a href="https://github.com/ivan0525/EchoBox">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ivan0525&repo=EchoBox&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="EchoBox" />
+  <a href="https://github.com/ivan0525/Hydro">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ivan0525&repo=Hydro&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="Hydro" />
   </a>
   <a href="https://github.com/ivan0525/fe-notes">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=ivan0525&repo=fe-notes&theme=transparent&title_color=6366F1&icon_color=8B5CF6&text_color=6B7280&border_color=E5E7EB" alt="fe-notes" />
